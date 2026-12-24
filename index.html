@@ -18,12 +18,12 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-// 멘탈가루 영상 속 QR과 짧은 주소가 들어오는 문. 게임 주소가 바뀌거나 앱으로 나오면 아래 TO 한 줄만 고친다.
-var TO = 'https://omycom-dev.github.io/toegeun/', S = (new URLSearchParams(location.search).get('s') || 'qr').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 14);
+// 멘탈가루 채널에서 오는 손님이 들어오는 문 (프로필 링크 = ch · 영상 속 QR = ?s=qr · 가로 영상 설명 = ?s=long). 게임 주소가 바뀌거나 앱으로 나오면 아래 TO 한 줄만 고친다.
+var TO = 'https://omycom-dev.github.io/toegeun/', S = (new URLSearchParams(location.search).get('s') || 'ch').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 14);
 location.replace(TO + '?s=' + S + '#mentalgaru');
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=https://omycom-dev.github.io/toegeun/?s=qr#mentalgaru"></noscript>
+<noscript><meta http-equiv="refresh" content="0;url=https://omycom-dev.github.io/toegeun/?s=ch#mentalgaru"></noscript>
 <style>html,body{height:100%;margin:0}body{display:grid;place-items:center;background:radial-gradient(90% 60% at 50% 38%,#ffdf9a,#ff9a5a 55%,#d8452f);font:18px/1.6 "Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#43221a;text-align:center;word-break:keep-all}img{width:112px;height:112px;border-radius:26px;box-shadow:0 5px 0 #7a1f0a55}a{color:#43221a;font-weight:700}</style>
 </head>
-<body><main><img src="icon.png" alt=""><p>출근하는 중입니다. 넵!<br><a href="https://omycom-dev.github.io/toegeun/?s=qr#mentalgaru">안 열리면 여기를 눌러 주세요</a></p></main></body>
+<body><main><img src="icon.png" alt=""><p>출근하는 중입니다. 넵!<br><a href="https://omycom-dev.github.io/toegeun/?s=ch#mentalgaru">안 열리면 여기를 눌러 주세요</a></p></main></body>
 </html>
